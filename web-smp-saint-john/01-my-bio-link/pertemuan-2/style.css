@@ -1,0 +1,50 @@
+body {
+  background-image: url("images/latar.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: 0;
+  padding-top: 40px;
+  color: white;
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+
+img {
+  border: 6px solid #ffd23f;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 44px;
+  margin: 10px;
+}
+
+/* BARU di pertemuan 2 */
+.kartu {
+  background-color: rgba(35, 24, 92, 0.6);
+  backdrop-filter: blur(12px);
+  max-width: 300px;
+  margin: auto;
+  padding: 24px;
+  border-radius: 36px;
+}
+
+.tombol {
+  display: block;
+  background-color: white;
+  color: #23185c;
+  text-decoration: none;
+  padding: 16px;
+  margin: 18px 0;
+  border-radius: 20px;
+  box-shadow: 0 6px 0 #ff7096;
+  transition: 0.2s;
+}
+
+.tombol:hover {
+  background-color: #ffd23f;
+  transform: scale(1.06) rotate(-2deg);
+}

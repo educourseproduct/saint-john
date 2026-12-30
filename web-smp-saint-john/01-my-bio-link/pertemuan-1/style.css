@@ -1,0 +1,23 @@
+body {
+  background-image: url("images/latar.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100vh;
+  box-sizing: border-box;
+  margin: 0;
+  padding-top: 40px;
+  color: white;
+  font-family: "Fredoka", sans-serif;
+  font-size: 20px;
+  text-align: center;
+}
+
+img {
+  border: 6px solid #ffd23f;
+  border-radius: 50%;
+}
+
+h1 {
+  font-size: 44px;
+  margin: 10px;
+}

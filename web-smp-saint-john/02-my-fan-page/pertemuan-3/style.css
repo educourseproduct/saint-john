@@ -1,0 +1,45 @@
+body {
+  margin: 0;
+  color: #1d2b53;
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+}
+
+header {
+  background-image: url("images/latar.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 40px 20px;
+}
+
+h1, h2, strong {
+  font-family: "Bebas Neue", sans-serif;
+  font-size: 56px;
+  font-weight: normal;
+  margin: 0;
+}
+
+h1 {
+  font-size: 130px;
+  line-height: 1;
+}
+
+section {
+  padding: 60px 20px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+strong {
+  display: block;
+  font-size: 100px;
+  color: #d21f3c;
+}
+
+.fakta {
+  background-color: #ffd166;
+}

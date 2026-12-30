@@ -1,0 +1,49 @@
+body {
+  background-color: #0b7a5b;
+  color: #12372a;
+  font-family: "Trebuchet MS", sans-serif;
+  text-align: center;
+}
+
+.kotak {
+  background-color: white;
+  max-width: 320px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 20px;
+}
+
+button {
+  background-color: #ffb703;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+/* BARU di pertemuan 6 */
+#saldo {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+input, button {
+  font-size: 18px;
+  padding: 12px;
+  margin: 6px;
+}
+
+#pesan {
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.aman {
+  background-color: #c8f2d4;
+}
+
+.hampir {
+  background-color: #ffe08a;
+}
+
+.kurang {
+  background-color: #ffc2c2;
+}
